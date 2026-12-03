@@ -40,4 +40,6 @@
 <text x="370" y="190" font-size="12" class="dim">stars</text>
 <text x="490" y="168" font-size="26" font-weight="700" class="cyan" filter="url(#glow)">0</text>
 <text x="490" y="190" font-size="12" class="dim">followers</text>
+<text x="610" y="168" font-size="26" font-weight="700" class="cyan" filter="url(#glow)">35</text>
+<text x="610" y="190" font-size="12" class="dim">contributions this year</text>
 </svg>
